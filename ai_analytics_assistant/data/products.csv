@@ -1,0 +1,16 @@
+product_id,product_name,category,list_price
+P001,Product 001,Consumables,301.98
+P002,Product 002,Consumables,500.26
+P003,Product 003,Software,82.41
+P004,Product 004,Services,249.56
+P005,Product 005,Consumables,101.27
+P006,Product 006,Services,502.81
+P007,Product 007,Software,203.21
+P008,Product 008,Hardware,100.87
+P009,Product 009,Hardware,503.77
+P010,Product 010,Software,251.44
+P011,Product 011,Software,253.39
+P012,Product 012,Services,149.29
+P013,Product 013,Software,82.66
+P014,Product 014,Software,502.83
+P015,Product 015,Hardware,403.73
